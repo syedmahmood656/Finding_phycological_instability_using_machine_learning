@@ -1,0 +1,45 @@
+# Virtual Environment (Windows)
+virtualenvwrapper-win
+
+# Web Framework
+django
+
+# Machine Learning / Deep Learning
+scikit-learn
+tensorflow
+keras
+torch
+torchvision
+
+# Data Processing
+pandas
+joblib
+
+# NLP
+nltk
+
+# Visualization
+seaborn
+
+
+# Image Processing
+Pillow
+
+# Excel Handling
+openpyxl
+xlwt
+
+# Database
+mysqlclient==2.0
+
+
+# Utilities
+requests
+tqdm
+
+
+# Security / Encryption
+cryptography
+
+# Jupyter Environment
+jupyter
